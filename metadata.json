@@ -1,0 +1,7 @@
+{
+  "name": "MedidaCerta AI",
+  "description": "Aplicativo de medição corporal inteligente e provador virtual com IA.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
